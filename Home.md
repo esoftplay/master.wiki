@@ -1,1 +1,1 @@
-Welcome to the master wiki!
+to use this framework you can go to [dev.esoftplay.com](http://dev.esoftplay.com). Currently I can only post articles in Indonesian, hope one day I have enough time to translate all documents in english.
